@@ -1,0 +1,223 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.2">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000; min-height: 14.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;meta charset="UTF-8"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;title&gt;Fat Cow Training System&lt;/title&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;style&gt;</span></p>
+<p class="p1"><span class="s1">body {</span></p>
+<p class="p1"><span class="s1">    margin:0;</span></p>
+<p class="p1"><span class="s1">    font-family: Arial;</span></p>
+<p class="p1"><span class="s1">    background:#0a0a0a;</span></p>
+<p class="p1"><span class="s1">    color:white;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.header {</span></p>
+<p class="p1"><span class="s1">    text-align:center;</span></p>
+<p class="p1"><span class="s1">    padding:12px;</span></p>
+<p class="p1"><span class="s1">    color:gold;</span></p>
+<p class="p1"><span class="s1">    background:black;</span></p>
+<p class="p1"><span class="s1">    font-size:18px;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.nav {</span></p>
+<p class="p1"><span class="s1">    display:flex;</span></p>
+<p class="p1"><span class="s1">    overflow-x:auto;</span></p>
+<p class="p1"><span class="s1">    padding:10px;</span></p>
+<p class="p1"><span class="s1">    background:#141414;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.nav div {</span></p>
+<p class="p1"><span class="s1">    margin-right:15px;</span></p>
+<p class="p1"><span class="s1">    cursor:pointer;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.section {</span></p>
+<p class="p1"><span class="s1">    display:none;</span></p>
+<p class="p1"><span class="s1">    padding:15px;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.card {</span></p>
+<p class="p1"><span class="s1">    background:#1a1a1a;</span></p>
+<p class="p1"><span class="s1">    padding:15px;</span></p>
+<p class="p1"><span class="s1">    margin-bottom:12px;</span></p>
+<p class="p1"><span class="s1">    border-radius:10px;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">button {</span></p>
+<p class="p1"><span class="s1">    background:gold;</span></p>
+<p class="p1"><span class="s1">    border:none;</span></p>
+<p class="p1"><span class="s1">    padding:8px;</span></p>
+<p class="p1"><span class="s1">    margin-top:6px;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.progress {</span></p>
+<p class="p1"><span class="s1">    height:6px;</span></p>
+<p class="p1"><span class="s1">    background:#333;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.fill {</span></p>
+<p class="p1"><span class="s1">    height:6px;</span></p>
+<p class="p1"><span class="s1">    background:gold;</span></p>
+<p class="p1"><span class="s1">    width:0%;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">&lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;body&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;div class="header"&gt;Fat Cow Team App&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;div class="nav"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div onclick="show('home')"&gt;🏠&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div onclick="show('service')"&gt;🍽&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div onclick="show('menu')"&gt;🍣&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div onclick="show('diet')"&gt;⚠️&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div onclick="show('guest')"&gt;⭐&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div onclick="show('upsell')"&gt;💰&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;div class="progress"&gt;&lt;div id="bar" class="fill"&gt;&lt;/div&gt;&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;!-- HOME --&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div id="home" class="section" style="display:block"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="card"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;h3&gt;Welcome&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1">&lt;p&gt;Your role: Deliver premium dining experiences with confidence and precision.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;!-- SERVICE --&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div id="service" class="section"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="card"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;h3&gt;Full Service Flow&lt;/h3&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;button onclick="info('Welcome warmly, confirm reservation, use guest name')"&gt;1 Reception&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="info('Introduce yourself and offer drinks immediately')"&gt;2 Approach&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="info('Ask for membership and dietary restrictions')"&gt;3 Engage&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="info('Guide through menu and recommend signature dishes')"&gt;4 Menu&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="info('Repeat order clearly with seat positions')"&gt;5 Order&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="info('Serve drinks within 3 minutes')"&gt;6 Drinks&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="info('Serve starters within 5-7 minutes')"&gt;7 Starters&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="info('Check quality: body language + verbal check')"&gt;8 Check&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="info('Clear plates only when ALL guests finished')"&gt;9 Clearing&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="info('Offer dessert and coffee')"&gt;10 Dessert&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="info('Prepare bill before asked')"&gt;11 Billing&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="info('Thank guest and assist departure')"&gt;12 Departure&lt;/button&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;p id="output"&gt;&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;button onclick="complete()"&gt;Mark Complete&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;!-- MENU --&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div id="menu" class="section"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="card"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;h3&gt;Signature Knowledge&lt;/h3&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;p&gt;&lt;b&gt;Tai Carpaccio&lt;/b&gt;&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="info('Upsell: Blanc de Blancs pairing')"&gt;Tip&lt;/button&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;p&gt;&lt;b&gt;Wagyu A5 Ribeye&lt;/b&gt;&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="info('Suggest medium doneness')"&gt;Tip&lt;/button&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;p&gt;&lt;b&gt;Premium Donburi&lt;/b&gt;&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="info('Upsell truffle / foie gras')"&gt;Tip&lt;/button&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;button onclick="complete()"&gt;Done&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;!-- DIET --&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div id="diet" class="section"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="card"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;h3&gt;Diet Awareness&lt;/h3&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;button onclick="info('Gluten: avoid soy-based sauces unless confirmed safe')"&gt;Gluten&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="info('Dairy: avoid butter, cream, cheese')"&gt;Dairy&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="info('Vegetarian: no meat or seafood')"&gt;Vegetarian&lt;/button&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;button onclick="complete()"&gt;Done&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;!-- GUEST --&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div id="guest" class="section"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="card"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;h3&gt;Guest Scenarios&lt;/h3&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;p&gt;Guest stops eating halfway.&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;button onclick="scenario('correct')"&gt;Check immediately&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="scenario('wrong')"&gt;Wait&lt;/button&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;p id="result"&gt;&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;button onclick="complete()"&gt;Done&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;!-- UPSELL --&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div id="upsell" class="section"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="card"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;h3&gt;Upselling Training&lt;/h3&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;p&gt;Do NOT ask yes/no questions.&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;button onclick="info('Correct: "May I recommend our signature Wagyu to start?"')"&gt;Correct Approach&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="info('Wrong: "Do you want Wagyu?"')"&gt;Wrong Approach&lt;/button&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;button onclick="complete()"&gt;Done&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;script&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">let p=0;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">function show(id){</span></p>
+<p class="p1"><span class="s1">    document.querySelectorAll('.section').forEach(x=&gt;x.style.display="none");</span></p>
+<p class="p1"><span class="s1">    document.getElementById(id).style.display="block";</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">function info(text){</span></p>
+<p class="p1"><span class="s1">    document.getElementById("output").innerText=text;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">function scenario(type){</span></p>
+<p class="p1"><span class="s1">    if(type=="correct"){</span></p>
+<p class="p1"><span class="s1">        document.getElementById("result").innerText="✅ Good – proactive service.";</span></p>
+<p class="p1"><span class="s1">        complete();</span></p>
+<p class="p1"><span class="s1">    } else {</span></p>
+<p class="p1"><span class="s1">        document.getElementById("result").innerText="❌ Wrong – act fast always.";</span></p>
+<p class="p1"><span class="s1">    }</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">function complete(){</span></p>
+<p class="p1"><span class="s1">    p+=15;</span></p>
+<p class="p1"><span class="s1">    if(p&gt;100) p=100;</span></p>
+<p class="p1"><span class="s1">    document.getElementById("bar").style.width=p+"%";</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/script&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+</body>
+</html>
